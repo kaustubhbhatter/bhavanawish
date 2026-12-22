@@ -1,27 +1,36 @@
 
 const noBtn = document.getElementById("noBtn");
 const yesBtn = document.getElementById("yesBtn");
+const card = document.querySelector(".birthday-card");
 
 function moveNoButton() {
-  const rect = noBtn.getBoundingClientRect();
+  const cardRect = card.getBoundingClientRect();
+  const btnRect = noBtn.getBoundingClientRect();
 
-  const padding = 20;
-  const maxX = window.innerWidth - rect.width - padding;
-  const maxY = window.innerHeight - rect.height - padding;
+  const padding = 15;
 
-  // Move a short distance in a random direction
-  const bounceDistance = 100;
+  const maxX = card.clientWidth - btnRect.width - padding;
+  const maxY = card.clientHeight - btnRect.height - padding;
 
-  let x = rect.left + (Math.random() - 0.5) * bounceDistance * 2;
-  let y = rect.top + (Math.random() - 0.5) * bounceDistance * 2;
+  // Current position relative to the card
+  const currentX = btnRect.left - cardRect.left;
+  const currentY = btnRect.top - cardRect.top;
 
+  // Small random bounce
+  const distance = 110;
+
+  let x = currentX + (Math.random() - 0.5) * distance * 2;
+  let y = currentY + (Math.random() - 0.5) * distance * 2;
+
+  // Keep button inside the card
   x = Math.max(padding, Math.min(x, maxX));
   y = Math.max(padding, Math.min(y, maxY));
 
-  noBtn.style.position = "fixed";
+  noBtn.style.position = "absolute";
   noBtn.style.left = `${x}px`;
   noBtn.style.top = `${y}px`;
-  noBtn.style.zIndex = "1000";
+  noBtn.style.margin = "0";
+  noBtn.style.zIndex = "10";
 }
 
 noBtn.addEventListener("mouseenter", moveNoButton);
