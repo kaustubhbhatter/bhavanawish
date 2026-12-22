@@ -223,6 +223,7 @@ h1 {
   margin-bottom: 12px;
 }
 
+
 h2 {
   color: #73546a;
   font-size: 21px;
@@ -292,13 +293,32 @@ h2 {
   position: relative;
   width: 140px;
   height: 140px;
+  margin: 0 auto;
   border-radius: 50%;
+  overflow: hidden;
   border: 5px solid white;
-  background: linear-gradient(135deg, #ffe0eb, #f0deff);
+  background: #ffe0eb;
   box-shadow: 0 8px 25px #e9a9c755;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+}
+
+.hero-photo-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.letter-photo-placeholder {
+  overflow: hidden;
+}
+
+.letter-photo-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .hero-cake {
@@ -490,6 +510,17 @@ button {
   align-items: center;
   transform: rotateY(180deg);
   box-shadow: 0 5px 15px #dca5ba20;
+  overflow: hidden;
+}
+
+
+.memory-back img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 13px;
 }
 
 .memory-photo {
@@ -702,18 +733,29 @@ button {
   color: #e28aaa;
 }
 
+/* Final photo — slightly larger than welcome photo */
+.final-photo-block {
+  width: 160px;
+  max-width: 160px;
+  margin: 0 auto;
+}
+
 .final-photo-placeholder {
-  width: 175px;
-  height: 175px;
+  width: 160px;
+  height: 160px;
   margin: 0 auto 22px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
   border-radius: 50%;
+  overflow: hidden;
   border: 5px solid white;
-  background: linear-gradient(135deg, #ffe0eb, #ecdefc);
   box-shadow: 0 8px 30px #dba4bd50;
-  font-size: 75px;
+}
+
+.final-photo-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .final-title {
@@ -942,6 +984,12 @@ button {
 
   .letter-paper {
     padding: 25px 17px;
+  }
+}
+
+@media (max-width: 600px) {
+  .final-photo-block {
+    width: 160px;
   }
 }
 
