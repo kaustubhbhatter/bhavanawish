@@ -4,12 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday Bhavana ❤️</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <title>For Bhavana ❤️</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
+  <!-- Floating background decorations -->
   <div class="floating-decorations" aria-hidden="true">
     <span>♡</span>
     <span>✿</span>
@@ -18,43 +23,446 @@
     <span>🌷</span>
     <span>♡</span>
     <span>⭐</span>
+    <span>✧</span>
   </div>
+
+  <!-- Confetti is created here by JavaScript -->
+  <div id="confettiLayer" aria-hidden="true"></div>
 
   <main class="birthday-card">
 
     <div class="top-decoration">🎀</div>
 
-    <div class="photo-placeholder">
-  🎂
-  <span>🎀</span>
-</div>
+    <!-- Progress indicator -->
+    <header class="page-header">
+      <div class="brand">A LITTLE SOMETHING FOR YOU <span>♡</span></div>
+      <div class="page-counter" id="pageCounter">A little beginning</div>
+    </header>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
     </div>
 
-    <div class="eyebrow">A SPECIAL DAY IS HERE ✨</div>
 
-    <h1>Hey Bhavana! <span>💗</span></h1>
+    <!-- ================================= -->
+    <!-- PAGE 1: WELCOME                   -->
+    <!-- ================================= -->
 
-    <p class="message">
-      Someone very special was born today...
-      <br>
-      And I think you know who that is! 🥰
-    </p>
+    <section class="screen active" id="screen-welcome">
 
-    <div class="divider">✿ ───── ♡ ───── ✿</div>
+      <div class="hero-art">
+        <!-- Replace this illustration with Bhavana's photo later -->
+        <div class="hero-photo-placeholder">
+          <span class="hero-cake">🎂</span>
+          <span class="hero-ribbon">🎀</span>
+          <span class="hero-heart">💗</span>
+        </div>
+      </div>
 
-    <h2>Are you ready to celebrate your birthday?</h2>
+      <div class="eyebrow">TODAY IS ALL ABOUT YOU ✨</div>
 
-    <p class="subtext">Come on, there's a little surprise waiting for you!</p>
+      <h1>Hey Bhavana!</h1>
 
-    <div class="button-area">
-      <button id="yesBtn">YES! 💖</button>
-      <button id="noBtn">NO 🙈</button>
-    </div>
+      <p class="intro-text">
+        Someone very special was born today...
+        <br>
+        And I think you know who that is! 🥰
+      </p>
 
-    <div class="footer-note">Made with lots of love ♡</div>
+      <div class="divider">✿ ───── ♡ ───── ✿</div>
+
+      <h2>Are you ready to celebrate your birthday?</h2>
+
+      <p class="subtext">
+        I have a few little things I want to tell you.
+      </p>
+
+      <div class="button-area">
+        <button class="primary-btn" id="yesBtn">
+          YES! 💖
+        </button>
+
+        <button class="secondary-btn" id="noBtn">
+          NO 🙈
+        </button>
+      </div>
+
+      <p class="footer-note">Made with lots of love ♡</p>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 2: OUR MEMORIES              -->
+    <!-- ================================= -->
+
+    <section class="screen" id="screen-memories">
+
+      <div class="section-icon">📸</div>
+
+      <div class="eyebrow">A LITTLE TRIP DOWN MEMORY LANE</div>
+
+      <h2 class="section-title">
+        Our little world
+      </h2>
+
+      <p class="section-description">
+        Some moments deserve to be kept a little closer.
+        Here's to the memories, the laughter, and all the little
+        moments that make our story ours.
+      </p>
+
+      <div class="memory-grid">
+
+        <!-- MEMORY 1: Replace placeholder with a photo later -->
+        <button class="memory-card" type="button" aria-expanded="false">
+        <span class="memory-card-inner">
+
+          <span class="memory-front">
+            <span class="memory-back-icon">💗</span>
+            <strong>The little moments</strong>
+            <small>
+              The simplest moments often become
+              the ones we remember most.
+            </small>
+            <span class="memory-hint">Turn for a memory ♡</span>
+          </span>
+
+          <span class="memory-back">
+            <span class="memory-photo memory-one">
+              <span>🌸</span>
+              <small>YOUR PHOTO HERE</small>
+            </span>
+          </span>
+
+        </span>
+      </button>
+
+
+        <!-- MEMORY 2 -->
+        <button class="memory-card" type="button" aria-expanded="false">
+          <span class="memory-card-inner">
+
+            <span class="memory-front">
+              <span class="memory-back-icon">✨</span>
+              <strong>Our adventures</strong>
+              <small>
+                Here's to all the places we've been
+                and all the ones still waiting for us.
+              </small>
+              <span class="memory-hint">Turn for a memory ♡</span>
+            </span>
+
+            <span class="memory-back">
+              <span class="memory-photo memory-two">
+                <span>🌷</span>
+                <small>YOUR PHOTO HERE</small>
+              </span>
+            </span>
+
+          </span>
+        </button>
+
+
+        <!-- MEMORY 3 -->
+        <button class="memory-card" type="button" aria-expanded="false">
+        <span class="memory-card-inner">
+
+          <span class="memory-front">
+            <span class="memory-back-icon">❤️</span>
+            <strong>My favourite person</strong>
+            <small>
+              Out of all the people in this world,
+              I'm glad our paths crossed.
+            </small>
+            <span class="memory-hint">Turn for a memory ♡</span>
+          </span>
+
+          <span class="memory-back">
+            <span class="memory-photo memory-three">
+              <span>🥰</span>
+              <small>YOUR PHOTO HERE</small>
+            </span>
+          </span>
+
+        </span>
+      </button>
+
+      </div>
+
+      <p class="memory-instruction">
+        Tap each little memory to turn it around.
+      </p>
+
+      <div class="screen-actions">
+        <button class="text-btn" data-prev>← Back</button>
+        <button class="primary-btn" data-next>
+          There's more 💗
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 3: THINGS I LOVE ABOUT YOU   -->
+    <!-- ================================= -->
+
+    <section class="screen" id="screen-love">
+
+      <div class="section-icon">💌</div>
+
+      <div class="eyebrow">A FEW THINGS ABOUT YOU</div>
+
+      <h2 class="section-title">
+        Little things I adore
+      </h2>
+
+      <p class="section-description">
+        I don't always say everything that crosses my mind.
+        So here's a little collection of things I hope you never forget.
+      </p>
+
+      <div class="love-note-grid">
+
+        <button class="love-note" type="button" aria-expanded="false">
+          <span class="love-note-front">
+            <span>🌷</span>
+            <strong>Your little quirks</strong>
+            <small>There's something about them...</small>
+            <em>Tap to read ♡</em>
+          </span>
+
+          <span class="love-note-reveal">
+            <strong>They make you, YOU.</strong>
+            <small>
+              Your little habits, your expressions,
+              the way you do things.
+              It's all part of what makes you special.
+            </small>
+          </span>
+        </button>
+
+
+        <button class="love-note" type="button" aria-expanded="false">
+          <span class="love-note-front">
+            <span>💗</span>
+            <strong>Your heart</strong>
+            <small>Something I appreciate...</small>
+            <em>Tap to read ♡</em>
+          </span>
+
+          <span class="love-note-reveal">
+            <strong>The person you are.</strong>
+            <small>
+              I appreciate the care, the kindness,
+              and the many little ways you show
+              how much you feel.
+            </small>
+          </span>
+        </button>
+
+
+        <button class="love-note" type="button" aria-expanded="false">
+          <span class="love-note-front">
+            <span>😊</span>
+            <strong>Your smile</strong>
+            <small>It deserves its own mention...</small>
+            <em>Tap to read ♡</em>
+          </span>
+
+          <span class="love-note-reveal">
+            <strong>Never stop smiling.</strong>
+            <small>
+              I hope life gives you countless reasons
+              to smile, laugh, and feel genuinely happy.
+            </small>
+          </span>
+        </button>
+
+
+        <button class="love-note" type="button" aria-expanded="false">
+          <span class="love-note-front">
+            <span>🦋</span>
+            <strong>Simply being you</strong>
+            <small>This one's important...</small>
+            <em>Tap to read ♡</em>
+          </span>
+
+          <span class="love-note-reveal">
+            <strong>You are enough.</strong>
+            <small>
+              You don't have to be anything more
+              or do anything extra to be loved
+              and appreciated.
+            </small>
+          </span>
+        </button>
+
+      </div>
+
+      <p class="memory-instruction">
+        Four little reminders, just for you.
+      </p>
+
+      <div class="screen-actions">
+        <button class="text-btn" data-prev>← Back</button>
+        <button class="primary-btn" data-next>
+          One more thing 💌
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 4: THE LETTER               -->
+    <!-- ================================= -->
+
+    <section class="screen" id="screen-letter">
+
+      <div class="section-icon">💌</div>
+
+      <div class="eyebrow">FROM MY HEART TO YOURS</div>
+
+      <h2 class="section-title">
+        A letter for you
+      </h2>
+
+      <p class="letter-intro">
+        There are some things that deserve more than
+        a quick message or a passing sentence.
+      </p>
+
+      <div class="letter-paper">
+
+        <div class="letter-decoration">♡</div>
+
+        <p class="letter-dear">Dear Bhavana,</p>
+
+        <p>
+          Happy birthday, my love! ❤️
+        </p>
+
+        <p>
+          I hope today reminds you of just how special
+          you are and how much you mean to me.
+        </p>
+
+        <p>
+          As you step into another year, I hope you
+          find more reasons to be happy, more moments
+          that make you laugh until your cheeks hurt,
+          and more days that make you feel proud of
+          the person you are becoming.
+        </p>
+
+        <p>
+          I hope you take time for yourself, do the
+          things that make your heart happy, explore
+          little corners of the world, and collect
+          beautiful memories along the way.
+        </p>
+
+        <p>
+          And through all the ordinary days, the
+          exciting ones, and everything in between,
+          I hope you always remember that you have
+          someone cheering for you.
+        </p>
+
+        <p>
+          I may not always find the perfect words
+          or say everything I feel, but I hope my
+          actions remind you how important you are
+          to me.
+        </p>
+
+        <p>
+          Here's to more laughter, more adventures,
+          more silly moments, more dreams, and many
+          more birthdays together.
+        </p>
+
+        <p>
+          Keep being you. Keep growing. Keep smiling.
+          And never forget that you deserve all
+          the beautiful things life has to offer.
+        </p>
+
+        <p class="letter-signoff">
+          With all my love,
+          <br>
+          Your favourite person ❤️
+        </p>
+
+        <div class="letter-bottom">✿ &nbsp; ♡ &nbsp; ✿</div>
+
+      </div>
+
+      <div class="screen-actions">
+        <button class="text-btn" data-prev>← Back</button>
+        <button class="primary-btn" data-next>
+          A final wish ✨
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 5: FINAL BIRTHDAY WISH       -->
+    <!-- ================================= -->
+
+    <section class="screen final-screen" id="screen-final">
+
+      <div class="final-hearts">♡ 💗 ♡</div>
+
+      <div class="final-photo-placeholder">
+        <!-- Replace this with a favourite photo of Bhavana later -->
+        <span>🌸</span>
+      </div>
+
+      <div class="eyebrow">AND FINALLY...</div>
+
+      <h2 class="final-title">
+        Happy Birthday,
+        <br>
+        Beautiful!
+      </h2>
+
+      <p class="final-message">
+        May this year be gentle with you,
+        generous with happiness, and full of
+        everything your heart has been wishing for.
+      </p>
+
+      <p class="final-message">
+        Here's to you, Bhavana.
+        Today, tomorrow, and always.
+      </p>
+
+      <div class="final-signature">
+        All my love, always. ❤️
+      </div>
+
+      <div class="final-decoration">
+        🌷 ✨ 🦋 ✨ 🌷
+      </div>
+
+      <button class="primary-btn replay-btn" id="replayBtn">
+        Read it all again ↺
+      </button>
+
+      <p class="footer-note">
+        Made just for you, with love ♡
+      </p>
+
+    </section>
 
   </main>
 
-  <script src="script.js"></script>
+  <script src="./script.js"></script>
+
 </body>
 </html>
