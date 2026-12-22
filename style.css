@@ -70,6 +70,7 @@ body {
   border-radius: 30px;
   box-shadow: 0 15px 50px rgba(196, 113, 151, 0.18);
   z-index: 2;
+  overflow: hidden;
 }
 
 .top-decoration {
